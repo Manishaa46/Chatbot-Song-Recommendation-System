@@ -1,0 +1,79 @@
+{
+    "happy": [
+        {"name": "Happy", "artist": "Pharrell Williams", "youtube_link": "https://www.youtube.com/watch?v=ZbZSe6N_BXs"},
+        {"name": "Can't Stop the Feeling", "artist": "Justin Timberlake", "youtube_link": "https://www.youtube.com/watch?v=ru0K8uYEZWw"}, 
+        {"name": "I Gotta Feeling", "artist": "The Black Eyed Peas", "youtube_link": "https://youtu.be/uSD4vsh1zDA?si=AGxMqI4rD-eTkUhk"},
+        {"name": "Good Vibrations", "artist": "The Beach Boys", "youtube_link": "https://youtu.be/Eab_beh07HU?si=5Ynhmj66qvWNOupP"},
+        {"name": "Let It Go", "artist": "Idina Menzel", "youtube_link":"https://youtu.be/YVVTZgwYwVo?feature=shared"}
+    ],
+    "sad": [
+        {"name": "Someone Like You", "artist": "Adele", "youtube_link": "https://www.youtube.com/watch?v=hLQl3WQQoQ0"},
+        {"name": "Fix You", "artist": "Coldplay", "youtube_link": "https://www.youtube.com/watch?v=k4V3Mo61fJM"},
+        {"name": "Tears In Heaven", "artist": "Eric Clapton", "youtube_link": "https://youtu.be/JxPj3GAYYZ0?si=U0w2LO5wcXvuQHfp"},
+        {"name": "EveryBody Hurts", "artist": "R.E.M", "youtube_link": " https://youtu.be/5rOiW_xY-kc?si=LBUuZEKJewOn4kKW  "},
+        {"name": "The Night We Met", "artist": "Lord Huron", "youtube_link": "  https://youtu.be/KtlgYxa6BMU?si=s_uJrqdKt1Uj_UIu "}
+    ],
+    "energetic": [
+        {"name": "Eye of the Tiger", "artist": "Survivor", "youtube_link": "https://www.youtube.com/watch?v=btPJPFnesV4"},
+        {"name": "Lose Yourself", "artist": "Eminem", "youtube_link": "https://www.youtube.com/watch?v=_Yhyp-_hX2s"},
+        {"name": "Don't Stop Me Now", "artist": "Queen", "youtube_link": "https://youtu.be/MHi9mKq0slA?si=25zmtR4ERNL9iH7o "},
+        {"name": "We Will Rock You", "artist": "Queen", "youtube_link": "https://youtu.be/-tJYN-eG1zk?si=543Kk9bQkF5MzBu5 "},
+        {"name": "firepower", "artist": "Judas Priest", "youtube_link": "https://youtu.be/6QtjdDiMLVg?si=6VgANvzN61U-dcJX "}
+    ],
+    "celebration": [
+        {"name": "Celebration", "artist": "Kool and the Gang", "youtube_link": "https://youtu.be/3GwjfUFyY6M?si=44CUY9KJcvnImuce"},
+        {"name": "We Are the Champions", "artist": "Queen", "youtube_link": "https://youtu.be/KXw8CRapg7k?si=9hhYDqoLLYvzNwwP "},
+        {"name": "Don't Stop Believin", "artist": "Journey", "youtube_link": "https://youtu.be/1k8craCGpgs?si=EIis8qigfbrpON41 "},
+        {"name": "Raise Your Glass", "artist": "Pink", "youtube_link": " https://youtu.be/XjVNlG5cZyQ?si=OrNV-4KDQ05zDrJX"},
+        {"name": "Blinding Lights", "artist": "The Weeknd", "youtube_link": "https://youtu.be/4NRXx6U8ABQ?si=EdjbA7OTe2LePrC4"}
+    ],
+    "romantic": [
+        {"name": "Endless Love", "artist": "Diana Ross", "youtube_link": "https://youtu.be/eUziaLN7xDc?si=wSzT6O4eR90Ntcyp "},
+        {"name": "All of Me", "artist": "John Legend", "youtube_link": "https://youtu.be/450p7goxZqg?si=hnchbgUQ8BImx1HU "},
+        {"name": "Just The Way You Are", "artist": "Bruno Mars", "youtube_link": "https://youtu.be/LjhCEhWiKXk?si=xGbM3UQXYcfdAJj6 "},
+        {"name": "Make You Feel My Love", "artist": "Ellie Goulding", "youtube_link": "https://youtu.be/AJtDXIazrMo?si=I7UYM2NNA4WoO6uC "},
+        {"name": "I Will Always Love You", "artist": "Whitney Houston", "youtube_link": " https://youtu.be/3JWTaaS7LdU?si=opj-owvu6iQx9BGk"}
+    ],
+    "devotional": [
+        {"name": "Take Me to the King", "artist": "Tamela Mann", "youtube_link": "https://youtu.be/wU3qgPn3bGA?si=G8RgukF2XsNIK8Bw "},
+        {"name": "Total Praise", "artist": "Richard Smallwood", "youtube_link": "https://youtu.be/jCjaUwEsMdQ?si=necDmcxc-TmooSmb "},
+        {"name": "Way Maker", "artist": "Sinach", "youtube_link": "https://youtu.be/QM8jQHE5AAk?si=JSfruC5dlxNrhB0o "},
+        {"name": "We Fall Down", "artist": "Donnie McClukin", "youtube_link": "https://youtu.be/S0tX_ctp0Gs?si=8pOpI-UFhjYqzWf6 "},
+        {"name": "Shout to the Lord", "artist": "Hillsong Workshop", "youtube_link": "https://youtu.be/5_aIauL2xKA?si=kaP3y40Fflxwx9I3 "}
+    ],
+    "hindi": [
+        {"name": "Tera Ban Jaunga", "artist": "Tulsi Kumar", "youtube-link": "https://youtu.be/Qdz5n1Xe5Qo?si=pjug462pJ8yvOOtI "},
+        {"name": "Tum Hi Ho", "artist": "Arijit Singh", "youtube_link": "https://youtu.be/Umqb9KENgmk?si=ceDs6mt0aJBJEfMV "},
+        {"name": "Kala Chashma", "artist": "Neha kakkar", "youtube_link": "https://youtu.be/k4yXQkG2s1E?si=ZDVl2iENHZ5bIfTy "},
+        {"name": "Soja Zara", "artist": "Madhushree", "youtube_link": "https://youtu.be/bESWkKFsKZE?si=6DJGTVq80DCpaCjZ "},
+        {"name": "Nadaaniyan", "artist": "Akshath", "youtube_link": "https://youtu.be/gPpQNzQP6gE?si=OJ8NIQqlW4Y9Slha "}
+    ],
+    "marathi": [
+        {"name": "Gulabi Sadi", "artist": "Sanju Rathod", "youtube_link": "https://youtu.be/B_6d3RBiEN0?si=VCP9zhNaglxuwXgG"},
+        {"name": "Hrudayat Vaje Something", "artist": "Vidhit Patankar", "youtube_link": "https://youtu.be/o416zM22IaY?si=V7l4db1tX6t41DNG"},
+        {"name": "Zapuk Zupuk Vajatay", "artist": "Yogesh Bhawal", "youtube_link": "https://youtu.be/L0hpovCZ8_M?si=HBtbKsUJXyDeD-np "},
+        {"name": "Mazhi Vithu Mauli", "artist": "Shamika Bhide", "youtube_link": "https://youtu.be/6A5im1-PbEE?si=QJm8Ra36auLYoo70"},
+        {"name": "Zingaat", "artist": "Ajay-Atul", "youtube_link": "https://youtu.be/2gcsgfzqN8k?si=zDNI7f5XcoW3NNd-"}
+    ],
+    "kannada": [
+        {"name": "Mayavi", "artist": "Sonu Nigam", "youtube_link": "https://youtu.be/TMY1g8pAktk?si=-OsyX3KONm18SIxY "},
+        {"name": "Dwapara", "artist": "Jaskaran Singh", "youtube_link": "https://youtu.be/wiur_AGatGU?si=QvWb9Pz9xwYx80Ix "},
+        {"name": "Jeeva Neene", "artist": "Sonu Nigam", "youtube_link": "https://youtu.be/AbdsDpDEUTI?si=IMehCVDDInwbof_V "},
+        {"name": "Jeeva Kottavalu", "artist": "Aniruddha Shastry", "youtube_link": " https://youtu.be/yP9Bjr5YEwQ?si=4c9sqScvRMGOtmRM"},
+        {"name": "Nanage Neenu", "artist": "Vijay Prakash", "youtube_link": "https://youtu.be/_YRZ0jON6Pk?si=EB1mxnIC8coe4bOL "}
+    ],
+    "tamil": [
+        {"name": "Hey Minnale", "artist": "Karthik Netha", "youtube_link": "https://youtu.be/0Z3I8TSUwLI?si=Bkg_HvwaQdfxQkno "},
+        {"name": "Kissik", "artist": "Sublahshini", "youtube_link": "https://youtu.be/IP4upKvLspU?si=FE57iH02lHUdIaQD "},
+        {"name": "Manasilaayo", "artist": "Anirudh Ravichander", "youtube_link": "https://youtu.be/5WsUIeNAtbM?si=tQ96LQk0Yxb1hSU8 "},
+        {"name": "Aasa Kooda", "artist": "Sai Smriti", "youtube_link": " https://youtu.be/a3Ue-LN5B9U?si=i9cTmE9ytTZ5hZm0"},
+        {"name": "Illuminati", "artist": "Dabzee", "youtube_link": "https://youtu.be/tOM-nWPcR4U?si=DCM__xvV4N5cfuiP"}
+    ],
+    "telugu": [
+        {"name": "Inkem Inkem", "artist": "Sid Sriram", "youtube_link": "https://youtu.be/LPeZOE8ZIHI?si=Su5lthB67t3O2Abw "},
+        {"name": "Bujji Thalli", "artist": "Javed Ali", "youtube_link": " https://youtu.be/DDBUrQ8bdlc?si=N_HfAuh4GmfSoQW9"},
+        {"name": "Hey Rangule", "artist": "Anurag Kulkarni", "youtube_link": "https://youtu.be/qaf4cDPsW68?si=C-crHy5EiVDcpa-s "},
+        {"name": "NaaNaa Hyraanaa", "artist": "Shreya Ghoshal", "youtube_link": "https://youtu.be/EqDlrimnMCE?si=cSEe9QnCOebDSn5h "},
+        {"name": "Usure Usure", "artist": "Soorya Shyam Gopal", "youtube_link": "https://youtu.be/UUAFkk8KSl4?si=Au9CX89swwdpFqHM "}
+    ]
+}

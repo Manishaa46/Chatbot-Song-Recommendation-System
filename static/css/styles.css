@@ -1,0 +1,63 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 20vh;
+    background-image: url("./img4.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    line-height: 1.6;
+    font-size: 1.2rem;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+h1 {
+    text-align: center;
+    color: #141403;
+    font-size: 2rem;
+}
+a { 
+    text-align: center;
+    color:#140303;
+}
+
+input {
+    width: 200px;
+    text-align:center;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #1c96d3;
+    border-radius: 100px;
+}
+
+button {
+    width: 400px;
+    margin: 15px;
+    padding: 10px;
+    background-color: #007bff;
+    color: rgb(32, 218, 225);
+    border: grey;
+    border-radius: 100px;
+    cursor: pointer;
+    text-align:center;
+}
+
+button:hover {
+    background-color: #3f88d6;
+    text-align: center;
+}
+
+thank_you {
+    background-image:url("./img7.jpg") ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+
+
+
